@@ -1,0 +1,19 @@
+# Exclude frontend projects from Docker context
+construction-frontend/
+Frontend/
+node_modules/
+dist/
+out/
+
+# Exclude IDE and build caches
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+.git/
+.gitignore
+README.md
+Docker/

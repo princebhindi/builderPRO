@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BuilderManagementSystem.API/BuilderManagementSystem.API.csproj" />
+  <Project Path="BuilderManagementSystem.Application/BuilderManagementSystem.Application.csproj" />
+  <Project Path="BuilderManagementSystem.Domain/BuilderManagementSystem.Domain.csproj" />
+  <Project Path="BuilderManagementSystem.Infrastructure/BuilderManagementSystem.Infrastructure.csproj" />
+</Solution>

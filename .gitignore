@@ -1,0 +1,40 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+asmodeus/
+bin/
+obj/
+
+# Visual Studio cache and settings
+.vs/
+.vs*
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# Tools
+_ReSharper*/
+*.[Re]User
+*.DotSettings.user
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Frontend folders (IMPORTANT: Exclude frontend from the API repository)
+construction-frontend/
+Frontend/
+node_modules/
+
+# User Secrets / Private config
+# appsettings.Development.json
