@@ -28,7 +28,7 @@ builder.Services.AddCors(options =>
 
 // Configure EF Core DbContext
 builder.Services.AddDbContext<BuilderManagementSystem.Infrastructure.Data.ApplicationDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Register DI
 builder.Services.AddScoped<IUserRepository, UserRepository>();
